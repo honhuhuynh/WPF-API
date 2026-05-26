@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RevitAddIns>
+  <AddIn Type="Command">
+    <Name>HP CRevit Dầm</Name>
+    <Assembly>CRevit_Dầm.dll</Assembly>
+    <!--
+      ⚠️ BẮT BUỘC: Thay GUID bên dưới bằng GUID mới TRƯỚC KHI DEPLOY
+      Cách tạo GUID mới:
+        Visual Studio → Tools > Create GUID → Format 3 (Registry Format) → Copy
+      Lý do: Mỗi add-in phải có GUID riêng. Copy GUID từ add-in khác sẽ gây xung đột.
+    -->
+    <AddInId>{3FD3F25C-561E-4F26-B501-22A2665F694C}</AddInId>
+    <FullClassName>CRevit_Dầm.Commands.CreateBeamCommand</FullClassName>
+    <VendorId>HPCO</VendorId>
+    <VendorDescription>Hoang Phuc Consultant Co., Ltd | BIM Division</VendorDescription>
+  </AddIn>
+</RevitAddIns>

@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "Bash(Get-ChildItem \"C:\\\\Users\\\\HP\\\\Desktop\\\\CLAUDE PRJ\\\\CRevit_Dầm\" -Recurse -Name)",
+      "Bash(Sort-Object)",
+      "Bash(Format-List)",
+      "WebFetch(domain:www.revitapidocs.com)",
+      "Bash(ls \"C:\\\\Program Files\\\\Autodesk\\\\Revit 2026\\\\RevitAPI.dll\" 2>/dev/null && echo \"FOUND\" || echo \"NOT FOUND\")",
+      "Read(//c/Program Files/Autodesk/Revit 2026/**)",
+      "Bash(curl -s \"https://api.nuget.org/v3/query?q=revit+api+2026&take=20&prerelease=false\")",
+      "Bash(python3 -c \"import sys,json; data=json.load\\(sys.stdin\\); [print\\(d['id'], d['version']\\) for d in data.get\\('data',[]\\)]\")",
+      "Bash(curl -s \"https://api.nuget.org/v3/query?q=revit+api+2026&take=20\")",
+      "Bash(curl -s \"https://azuresearch-usnc.nuget.org/query?q=Nice3point.Revit&take=20\")",
+      "Bash(curl -s \"https://azuresearch-usnc.nuget.org/query?q=revit+api+2026&take=20\")",
+      "Bash(curl -s \"https://api.nuget.org/v3/registration5-semver1/nice3point.revit.api.revitapi/index.json\")",
+      "Bash(curl -s \"https://api.nuget.org/v3/registration5-semver1/nice3point.revit.api.revitapiui/index.json\")",
+      "WebFetch(domain:www.nuget.org)",
+      "Bash(curl -s \"https://api.nuget.org/v3/registration5-semver1/nice3point.revit.api.revitapi/2026.0.0.json\")",
+      "Bash(curl -s \"https://api.nuget.org/v3/registration5-semver1/nice3point.revit.api.revitapiui/2026.0.0.json\")",
+      "WebFetch(domain:github.com)"
+    ]
+  }
+}

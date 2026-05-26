@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ╔══════════════════════════════════════════════════════════════════╗
+  ║         CÔNG TY TNHH MTV HOÀNG PHÚC — BIM DIVISION             ║
+  ║         Template: Revit Add-in Manifest (.addin)                ║
+  ║         © 2026 Hoàng Phúc Consultant. All rights reserved.      ║
+  ╚══════════════════════════════════════════════════════════════════╝
+
+  HƯỚNG DẪN SỬ DỤNG:
+  1. Thay [HP_AddinName]     → tên project thực tế (VD: HP_BimParameterManager)
+  2. Thay [CommandClassName] → tên class command (VD: BimParameterManagerCommand)
+  3. Thay [GUID]             → tạo GUID mới bằng: Tools > Create GUID trong Visual Studio
+                               Format: XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX
+  4. KHÔNG dùng lại GUID từ add-in khác — mỗi add-in phải có GUID riêng
+
+  DEPLOY PATH:
+  - Per-user  : %APPDATA%\Autodesk\Revit\Addins\2026\
+  - All-users : C:\ProgramData\Autodesk\Revit\Addins\2026\
+  - Team      : \\SERVER-HP\BIM-Tools\Addins\Revit2026\
+-->
+
+<RevitAddIns>
+  <AddIn Type="Command">
+
+    <!-- Tên hiển thị trong Revit Add-Ins tab -->
+    <Name>HP_[AddinName]</Name>
+
+    <!-- Path đến .dll — để tên file thôi nếu .addin và .dll cùng thư mục -->
+    <Assembly>HP_[AddinName].dll</Assembly>
+
+    <!-- GUID duy nhất — TẠO MỚI, KHÔNG COPY TỪ ADD-IN KHÁC -->
+    <AddInId>XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX</AddInId>
+
+    <!-- Namespace đầy đủ đến class implement IExternalCommand -->
+    <FullClassName>HP_[AddinName].Commands.[CommandClassName]Command</FullClassName>
+
+    <!-- Mã nhà phát triển — HPCO cố định cho Hoàng Phúc -->
+    <VendorId>HPCO</VendorId>
+
+    <!-- Thông tin nhà phát triển -->
+    <VendorDescription>Hoang Phuc Consultant Co., Ltd | BIM Division | Binh Duong, Vietnam</VendorDescription>
+
+  </AddIn>
+</RevitAddIns>

@@ -1,0 +1,16 @@
+C:\Users\HP\Desktop\CLAUDE PRJ\CRevit_Dầm\CRevit_Dầm\obj\Release\net8.0-windows\CRevit_Dầm.csproj.AssemblyReference.cache
+C:\Users\HP\Desktop\CLAUDE PRJ\CRevit_Dầm\CRevit_Dầm\obj\Release\net8.0-windows\CRevit_Dầm_MarkupCompile.cache
+C:\Users\HP\Desktop\CLAUDE PRJ\CRevit_Dầm\CRevit_Dầm\obj\Release\net8.0-windows\UI\CreateBeamWindow.baml
+C:\Users\HP\Desktop\CLAUDE PRJ\CRevit_Dầm\CRevit_Dầm\obj\Release\net8.0-windows\UI\CreateBeamWindow.g.cs
+C:\Users\HP\Desktop\CLAUDE PRJ\CRevit_Dầm\CRevit_Dầm\obj\Release\net8.0-windows\CRevit_Dầm.g.resources
+C:\Users\HP\Desktop\CLAUDE PRJ\CRevit_Dầm\CRevit_Dầm\obj\Release\net8.0-windows\CRevit_Dầm.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\Desktop\CLAUDE PRJ\CRevit_Dầm\CRevit_Dầm\obj\Release\net8.0-windows\CRevit_Dầm.AssemblyInfoInputs.cache
+C:\Users\HP\Desktop\CLAUDE PRJ\CRevit_Dầm\CRevit_Dầm\obj\Release\net8.0-windows\CRevit_Dầm.AssemblyInfo.cs
+C:\Users\HP\Desktop\CLAUDE PRJ\CRevit_Dầm\CRevit_Dầm\obj\Release\net8.0-windows\CRevit_Dầm.csproj.CoreCompileInputs.cache
+C:\Users\HP\Desktop\CLAUDE PRJ\CRevit_Dầm\CRevit_Dầm\bin\Release\net8.0-windows\CRevit_Dầm.deps.json
+C:\Users\HP\Desktop\CLAUDE PRJ\CRevit_Dầm\CRevit_Dầm\bin\Release\net8.0-windows\CRevit_Dầm.dll
+C:\Users\HP\Desktop\CLAUDE PRJ\CRevit_Dầm\CRevit_Dầm\bin\Release\net8.0-windows\CRevit_Dầm.pdb
+C:\Users\HP\Desktop\CLAUDE PRJ\CRevit_Dầm\CRevit_Dầm\obj\Release\net8.0-windows\CRevit_Dầm.dll
+C:\Users\HP\Desktop\CLAUDE PRJ\CRevit_Dầm\CRevit_Dầm\obj\Release\net8.0-windows\refint\CRevit_Dầm.dll
+C:\Users\HP\Desktop\CLAUDE PRJ\CRevit_Dầm\CRevit_Dầm\obj\Release\net8.0-windows\CRevit_Dầm.pdb
+C:\Users\HP\Desktop\CLAUDE PRJ\CRevit_Dầm\CRevit_Dầm\obj\Release\net8.0-windows\ref\CRevit_Dầm.dll

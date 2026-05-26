@@ -1,0 +1,61 @@
+<!--
+  ╔══════════════════════════════════════════════════════════════════╗
+  ║         CÔNG TY TNHH MTV HOÀNG PHÚC — BIM DIVISION             ║
+  ║         Template: Revit Add-in Project File (.csproj)           ║
+  ║         Target: Revit 2026 | .NET Framework 4.8                 ║
+  ║         © 2026 Hoàng Phúc Consultant. All rights reserved.      ║
+  ╚══════════════════════════════════════════════════════════════════╝
+
+  HƯỚNG DẪN:
+  1. Thay HP_[AddinName] → tên project thực tế
+  2. Verify đường dẫn RevitAPI.dll tại máy local
+  3. KHÔNG thay đổi <Private>False</Private> — bắt buộc để không copy RevitAPI.dll vào output
+-->
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <!-- ═══ Cấu hình cơ bản ═══ -->
+    <TargetFramework>net48</TargetFramework>
+    <AssemblyName>HP_[AddinName]</AssemblyName>
+    <RootNamespace>HP_[AddinName]</RootNamespace>
+    <UseWPF>true</UseWPF>
+    <Nullable>enable</Nullable>
+    <LangVersion>latest</LangVersion>
+    <Platforms>x64</Platforms>
+
+    <!-- ═══ Branding Hoàng Phúc ═══ -->
+    <Company>Công ty TNHH MTV Hoàng Phúc</Company>
+    <Product>HP_[AddinName]</Product>
+    <Copyright>© 2026 Hoàng Phúc Consultant Co., Ltd. All rights reserved.</Copyright>
+    <Trademark>HP BIM Division</Trademark>
+    <Description>Revit Add-in — Hoàng Phúc BIM Division</Description>
+
+    <!-- ═══ Versioning ═══ -->
+    <AssemblyVersion>1.0.0.0</AssemblyVersion>
+    <FileVersion>1.0.0.0</FileVersion>
+    <Version>1.0.0</Version>
+
+    <!-- ═══ Output ═══ -->
+    <OutputPath>bin\$(Configuration)\</OutputPath>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+  </PropertyGroup>
+
+  <!-- ═══ Revit API References ═══ -->
+  <!-- ⚠️ Private=False: KHÔNG copy vào output — đã có sẵn trên máy Revit -->
+  <ItemGroup>
+    <Reference Include="RevitAPI">
+      <HintPath>C:\Program Files\Autodesk\Revit 2026\RevitAPI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="RevitAPIUI">
+      <HintPath>C:\Program Files\Autodesk\Revit 2026\RevitAPIUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+  </ItemGroup>
+
+  <!-- ═══ Resources ═══ -->
+  <ItemGroup>
+    <Resource Include="Resources\logo_HP.png" />
+  </ItemGroup>
+
+</Project>

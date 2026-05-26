@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "X2Y7fWK7Lok=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\HP\\Desktop\\CLAUDE PRJ\\CRevit_Dầm\\CRevit_Dầm\\CRevit_Dầm.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\HP\\.nuget\\packages\\nice3point.revit.api.revitapi\\2026.4.10\\nice3point.revit.api.revitapi.2026.4.10.nupkg.sha512",
+    "C:\\Users\\HP\\.nuget\\packages\\nice3point.revit.api.revitapiui\\2026.4.10\\nice3point.revit.api.revitapiui.2026.4.10.nupkg.sha512"
+  ],
+  "logs": []
+}
